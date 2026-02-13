@@ -1,70 +1,118 @@
-# Getting Started with Create React App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+#PROJECT FOLDER STRUCTURE===================START
 
-## Available Scripts
+vr-realestate/
+│
+├── public/
+│   ├── assets/
+│   │   ├── images/
+│   │   │   ├── living.jpg
+│   │   │   ├── bedroom.jpg
+│   │   │   └── exterior.jpg
+│   │   └── models/
+│   │       └── sofa.glb
+│   │
+│   └── index.html
+│
+├── src/
+│
+│   ├── components/
+│   │   ├── common/
+│   │   │   ├── Loader.jsx
+│   │   │   └── Navbar.jsx
+│   │   │
+│   │   └── property/
+│   │       ├── PropertyCard.jsx
+│   │       └── PropertyList.jsx
+│   │
+│   ├── vr/
+│   │   ├── core/
+│   │   │   ├── VRCanvas.jsx
+│   │   │   ├── XRWrapper.jsx
+│   │   │   ├── Lighting.jsx
+│   │   │   └── CameraRig.jsx
+│   │   │
+│   │   ├── components/
+│   │   │   ├── RoomSphere.jsx
+│   │   │   ├── Hotspot.jsx
+│   │   │   ├── ModelLoader.jsx
+│   │   │   └── Teleport.jsx
+│   │   │
+│   │   ├── hooks/
+│   │   │   ├── useRoomNavigation.js
+│   │   │   └── useHotspot.js
+│   │   │
+│   │   └── data/
+│   │       └── propertyData.js
+│   │
+│   ├── pages/
+│   │   ├── Home.jsx
+│   │   ├── PropertyViewer.jsx
+│   │   └── Booking.jsx
+│   │
+│   ├── services/
+│   │   └── api.js
+│   │
+│   ├── App.js
+│   ├── index.js
+│   └── App.css
+│
+├── .env
+├── package.json
+└── README.md
 
-In the project directory, you can run:
 
-### `npm start`
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+#PROJECT FOLDER STRUCTURE===================END
+#PROJECT FOLDER DESCRIPTION===================START
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
 
-### `npm test`
+🧠 Structure Explanation
+🔹 public/assets
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+360 images aur 3D models yaha rahenge
+Backend se future me S3 link bhi aa sakta hai.
 
-### `npm run build`
+🔹 src/vr/core
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Yaha VR ka base setup rahega:
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Canvas
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+XR setup
 
-### `npm run eject`
+Camera
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Light
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Ye reusable hoga har property ke liye.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+🔹 src/vr/components
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Ye real 3D blocks hain:
 
-## Learn More
+360 sphere
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Hotspot
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+GLTF model
 
-### Code Splitting
+Teleport system
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+🔹 src/vr/hooks
 
-### Analyzing the Bundle Size
+Yaha VR logic hoga:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+Room change
 
-### Making a Progressive Web App
+Hotspot click
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+Controller events
 
-### Advanced Configuration
+🔹 pages
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+Normal React routing pages
 
-### Deployment
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+#PROJECT FOLDER DESCRIPTION===================END
 
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
